@@ -59,8 +59,8 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
+          const distDir = path.resolve(import.meta.dirname, 'dist');
+          const srcAssets = path.resolve(import.meta.dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
@@ -84,20 +84,20 @@ export default defineConfig(() => {
     build: {
       rollupOptions: {
         input: {
-          main: path.resolve(__dirname, 'index.html'),
-          termsAndConditions: path.resolve(__dirname, 'terms-and-conditions/index.html'),
-          privacyPolicy: path.resolve(__dirname, 'privacy-policy/index.html'),
-          communityGuidelines: path.resolve(__dirname, 'community-guidelines/index.html'),
-          deleteAccount: path.resolve(__dirname, 'delete-account/index.html'),
-          childSafetyPolicy: path.resolve(__dirname, 'child-safety-policy/index.html'),
-          support: path.resolve(__dirname, 'support/index.html'),
-          contact: path.resolve(__dirname, 'contact/index.html'),
+          main: path.resolve(import.meta.dirname, 'index.html'),
+          termsAndConditions: path.resolve(import.meta.dirname, 'terms-and-conditions/index.html'),
+          privacyPolicy: path.resolve(import.meta.dirname, 'privacy-policy/index.html'),
+          communityGuidelines: path.resolve(import.meta.dirname, 'community-guidelines/index.html'),
+          deleteAccount: path.resolve(import.meta.dirname, 'delete-account/index.html'),
+          childSafetyPolicy: path.resolve(import.meta.dirname, 'child-safety-policy/index.html'),
+          support: path.resolve(import.meta.dirname, 'support/index.html'),
+          contact: path.resolve(import.meta.dirname, 'contact/index.html'),
         },
       },
     },
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(import.meta.dirname, '.'),
       },
     },
     server: {

@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel & Co.",
+  "description": "Product design and web engineering studio building software systems, design languages, and conversion-focused web applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

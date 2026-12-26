@@ -91,12 +91,12 @@ const TRUST_ICONS: Record<TrustPillar['id'], typeof Heart> = {
 };
 
 const FOOTER_LINKS: { href: string; label: string }[] = [
-  { href: '/terms-and-conditions', label: 'Terms and Conditions' },
-  { href: '/privacy-policy', label: 'Privacy Policy' },
-  { href: '/community-guidelines', label: 'Community Guidelines' },
-  { href: '/delete-account', label: 'Delete Account' },
-  { href: '/child-safety-policy', label: 'Child Safety Policy' },
-  { href: '/contact', label: 'Contact' },
+  { href: './terms-and-conditions/', label: 'Terms and Conditions' },
+  { href: './privacy-policy/', label: 'Privacy Policy' },
+  { href: './community-guidelines/', label: 'Community Guidelines' },
+  { href: './delete-account/', label: 'Delete Account' },
+  { href: './child-safety-policy/', label: 'Child Safety Policy' },
+  { href: './contact/', label: 'Contact' },
 ];
 
 export default function App() {
@@ -301,21 +301,21 @@ export default function App() {
                         <span>
                           Read our{' '}
                           <a
-                            href="/community-guidelines"
+                            href="./community-guidelines/"
                             className="text-[#38BDF8] underline underline-offset-4 decoration-[#38BDF8]/70 hover:text-white transition-colors"
                           >
                             community guidelines
                           </a>
                           ,{' '}
                           <a
-                            href="/privacy-policy"
+                            href="./privacy-policy/"
                             className="text-[#38BDF8] underline underline-offset-4 decoration-[#38BDF8]/70 hover:text-white transition-colors"
                           >
                             privacy policy
                           </a>
                           , and{' '}
                           <a
-                            href="/child-safety-policy"
+                            href="./child-safety-policy/"
                             className="text-[#38BDF8] underline underline-offset-4 decoration-[#38BDF8]/70 hover:text-white transition-colors"
                           >
                             child safety policy
@@ -372,7 +372,7 @@ export default function App() {
         <div className="max-w-[1160px] mx-auto px-5 sm:px-6 flex flex-col items-center gap-6 text-center">
           <div className="flex flex-col items-center gap-2">
             <a
-              href="/"
+              href="./"
               aria-label="CHIMPOO Home"
               className="inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded-sm"
             >

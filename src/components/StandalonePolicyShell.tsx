@@ -27,12 +27,12 @@ interface StandalonePolicyShellProps {
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const POLICY_NAV: { key: PolicyPageKey; href: string; label: string }[] = [
-  { key: 'terms-and-conditions', href: '/terms-and-conditions', label: 'Terms and Conditions' },
-  { key: 'privacy-policy', href: '/privacy-policy', label: 'Privacy Policy' },
-  { key: 'community-guidelines', href: '/community-guidelines', label: 'Community Guidelines' },
-  { key: 'delete-account', href: '/delete-account', label: 'Delete Account' },
-  { key: 'child-safety-policy', href: '/child-safety-policy', label: 'Child Safety Policy' },
-  { key: 'contact', href: '/contact', label: 'Contact' },
+  { key: 'terms-and-conditions', href: '../terms-and-conditions/', label: 'Terms and Conditions' },
+  { key: 'privacy-policy', href: '../privacy-policy/', label: 'Privacy Policy' },
+  { key: 'community-guidelines', href: '../community-guidelines/', label: 'Community Guidelines' },
+  { key: 'delete-account', href: '../delete-account/', label: 'Delete Account' },
+  { key: 'child-safety-policy', href: '../child-safety-policy/', label: 'Child Safety Policy' },
+  { key: 'contact', href: '../contact/', label: 'Contact' },
 ];
 
 export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
@@ -84,7 +84,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
       <header className="sticky top-0 z-40 bg-[#050811]/90 backdrop-blur-md border-b border-[#38BDF8]/12">
         <div className="max-w-[1200px] mx-auto pl-3 pr-4 sm:px-6 h-16 flex items-center justify-between gap-6 sm:gap-8">
           <a
-            href="/"
+            href="../"
             aria-label="CHIMPOO Home"
             className="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded-sm"
           >
@@ -96,13 +96,13 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
             className="hidden md:flex items-center gap-7 text-sm font-medium text-[#94A3B8]"
           >
             <a
-              href="/#experience"
+              href="../#experience"
               className="hover:text-white transition-colors whitespace-nowrap shrink-0 py-1"
             >
               Experience
             </a>
             <a
-              href="/privacy-policy"
+              href="../privacy-policy/"
               className={`transition-colors whitespace-nowrap shrink-0 py-1 ${
                 pageKey === 'privacy-policy' ? 'text-white' : 'hover:text-white'
               }`}
@@ -110,7 +110,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
               Privacy
             </a>
             <a
-              href="/community-guidelines"
+              href="../community-guidelines/"
               className={`transition-colors whitespace-nowrap shrink-0 py-1 ${
                 pageKey === 'community-guidelines' ? 'text-white' : 'hover:text-white'
               }`}
@@ -118,7 +118,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
               Guidelines
             </a>
             <a
-              href="/support"
+              href="../support/"
               className={`transition-colors whitespace-nowrap shrink-0 py-1 ${
                 pageKey === 'support' ? 'text-white' : 'hover:text-white'
               }`}
@@ -239,7 +239,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
                     <p>
                       You can permanently delete your account and associated data at any time using our{' '}
                       <a
-                        href="/delete-account"
+                        href="../delete-account/"
                         className="text-[#38BDF8] underline underline-offset-4 decoration-[#38BDF8]/80 hover:text-white transition-colors"
                       >
                         Delete Account
@@ -673,7 +673,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
                   <div className="pt-2 flex flex-wrap items-center justify-between gap-4 text-sm text-[#94A3B8]">
                     <span>Still need help with your account?</span>
                     <a
-                      href="/contact"
+                      href="../contact/"
                       className="px-4 py-2 font-semibold text-white bg-gradient-to-r from-[#0284C7] to-[#1D4ED8] hover:brightness-110 rounded-lg transition-all"
                     >
                       Contact Support
@@ -797,7 +797,7 @@ export function StandalonePolicyShell({ pageKey }: StandalonePolicyShellProps) {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 flex flex-col items-center gap-6 text-center">
           <div className="flex flex-col items-center gap-2">
             <a
-              href="/"
+              href="../"
               aria-label="CHIMPOO Home"
               className="inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded-sm"
             >

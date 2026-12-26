@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import chimpooBirdOnly from '../assets/images/chimpoo_bird_only_1797237491685.jpg';
+import chimpooWordmarkGlow from '../assets/images/chimpoo_wordmark_glow.png';
 
 export const CHIMPOO_BIRD_IMAGE = chimpooBirdOnly;
-export const CHIMPOO_WORDMARK_IMAGE =
-  '/assets/aistudio/file_0000000032b48211a2a2ea6320924457_f314bb3b.png';
+export const CHIMPOO_WORDMARK_IMAGE = chimpooWordmarkGlow;
 
 function ChimpooGlowingWordmark({
   size = 'lg',

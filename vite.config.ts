@@ -44,6 +44,7 @@ function cleanDirectoryRoutesPlugin(): Plugin {
 
 export default defineConfig(() => {
   return {
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
@@ -64,11 +65,17 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          if (fs.existsSync(distDir)) {
+            fs.writeFileSync(path.resolve(distDir, '.nojekyll'), '');
+          }
           for (const route of STANDALONE_ROUTES) {
             const routeIndex = path.resolve(distDir, route, 'index.html');
             const flatHtml = path.resolve(distDir, `${route}.html`);
             if (fs.existsSync(routeIndex)) {
-              fs.copyFileSync(routeIndex, flatHtml);
+              const html = fs
+                .readFileSync(routeIndex, 'utf8')
+                .replace(/(src|href)="\.\.\/assets\//g, '$1="./assets/');
+              fs.writeFileSync(flatHtml, html, 'utf8');
             }
           }
         },
